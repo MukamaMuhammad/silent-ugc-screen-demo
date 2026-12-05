@@ -38,11 +38,9 @@ Standard OS cursors (`24–32 px`) disappear after YouTube Shorts / TikTok compr
 
 ## 3. Desktop (PC) vs Mobile (Phone) Framing
 
-### Desktop / PC Recordings (`16:9` / `16:10` / `1280×800 @ 2×`)
-- **Default (Screen Studio Full-Desktop ↔ Deep-Zoom Flow):**
-  - **Always start on the FULL DESKTOP VIEW (`zoom = 1.0`)** — the entire rounded PC browser window sits cleanly centered inside `1080×1920` on a soft neutral backdrop so the viewer immediately sees the whole desktop layout.
-  - **Zoom IN (`1.9×–2.2×`, `26–30f inOutCubic`)** onto the exact active column/card where the oversized `84 px` Screen Studio cursor types, clicks, or reveals a result (bringing desktop body text to `≥ 34 px` cleanly inside 1080w).
-  - **Zoom OUT to Full Desktop (`1.0×`, `22–26f`) on key transitions** (e.g., moving from left input column to right results column, switching modes/formats, or finishing on the complete screen) before smoothly zooming back in on the next payoff!
+### Desktop / PC Recordings (`16:9` / `16:10` / `1280×800` / `1920×1080`)
+- **Default (`crop-fill` — Organic Casual PC Look):** Crop into the active working area and magnify **`1.8×–2.4×`** to fill `1080×1920` cleanly (zero black letterbox bars!). Keep desktop body text **`≥ 34 px`** at 1080 wide, and smoothly pan horizontally/vertically as the user moves from input to output.
+- **Alternative (`studio-card` — Wide Dashboards Only):** Use only when a full-width horizontal table/timeline must be seen at once; keep the background clean and neutral (`#F4F5F0`), then smoothly push `1.5×–2.0×` into the action region.
 
 ### Mobile / Phone Recordings (`9:16` / `432×768` / iOS & Android Captures)
 - **Default (`crop-fill` — Native Casual Phone Recording):** Full-bleed `1080×1920` edge-to-edge capture of the real mobile UI, with optional minimal mobile address bar (`🔒 domain.com/path`) at the top.

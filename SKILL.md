@@ -47,7 +47,7 @@ Read [references/craft-guide.md](./references/craft-guide.md) for desktop vs mob
 ### Mode A — Self-Record a Live App / Website (`scripts/record_live_demo.mjs`)
 Use when the user provides a live URL (`https://...` or `http://localhost:...`) or asks you to record the demo directly.
 
-1. Pick `--mode mobile` (records the real mobile web view at `432×768` → `1080×1920`, casual phone screen-recording look) or `--mode desktop` (records the real PC browser at `1280×800 @ 2× Retina`, **starting in Full Desktop view** cleanly framed inside `1080×1920`, smoothly **zooming in (`1.9×–2.2×`)** onto active clicks/typing/results, and **zooming back out to Full Desktop (`1.0×`)** on key transitions before zooming back in!).
+1. Pick `--mode mobile` (records the real mobile web view at `432×768` → `1080×1920`, casual phone screen-recording look) or `--mode desktop` (records the real PC browser at `1280×800`, cropping & panning smoothly around the active working area so desktop text stays crisp and readable on phones without letterboxing).
 2. Write a short scenario JSON (see [examples/live_mobile_scenario.json](./examples/live_mobile_scenario.json) and [examples/live_desktop_scenario.json](./examples/live_desktop_scenario.json)) covering **one satisfying user flow**:
    - Real organic inputs (`type` / `pasteLines` / `click` / `select`)
    - Real live API/app responses (`waitFor` pauses capture silently while waiting so dead spinners `> 15f` never enter the video)
