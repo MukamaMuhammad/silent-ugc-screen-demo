@@ -403,6 +403,10 @@ for (const step of scenario.steps || []) {
       }
       break;
     }
+    case 'key':
+      await page.keyboard.press(step.key);
+      await holdFrames(step.afterFrames ?? 6);
+      break;
     case 'waitFor': {
       // Wait silently in background so no dead spinner frames (>15f) pollute the recording!
       if (step.showLoadingFrames) await holdFrames(Math.min(15, step.showLoadingFrames));
