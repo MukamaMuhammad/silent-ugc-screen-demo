@@ -51,10 +51,12 @@ const urlBarText = scenario.urlBar ?? null; // e.g. "veridency.com/citation-chec
 const cursorSizeOutPx = scenario.cursorSizePx || 82; // Screen Studio oversized cursor @ 1080w
 
 // Mobile renders at 432x768 (1:2.5 -> 1080x1920).
-// Desktop renders at 1280x800 and crops a vertical 9:16 window (450x800 -> 1080x1920, ~2.4x magnified so text >= 34px!).
-const VIEWPORT = mode === 'desktop' ? { width: 1280, height: 800 } : { width: 432, height: 768 };
-const BASE_CROP_W = mode === 'desktop' ? 450 : 432;
-const BASE_CROP_H = mode === 'desktop' ? 800 : 768;
+// Desktop renders at 1280x1080 and crops a vertical 9:16 window (607x1080 -> 1080x1920, ~1.78x magnified so desktop cards fit cleanly with text >= 34px!).
+const VIEWPORT = mode === 'desktop'
+  ? { width: scenario.viewportWidth || 1280, height: scenario.viewportHeight || 1080 }
+  : { width: 432, height: 768 };
+const BASE_CROP_W = mode === 'desktop' ? Math.round((VIEWPORT.height * OUT_W) / OUT_H) : 432;
+const BASE_CROP_H = mode === 'desktop' ? VIEWPORT.height : 768;
 
 // Convert Screen Studio cursor height (82px at 1080w) into viewport CSS px
 const CURSOR_CSS_PX = Math.round(cursorSizeOutPx * (BASE_CROP_W / OUT_W));
