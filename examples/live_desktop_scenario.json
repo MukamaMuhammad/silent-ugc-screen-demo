@@ -1,0 +1,35 @@
+{
+  "mode": "desktop",
+  "url": "https://www.veridency.com/citation-checker",
+  "cursorSizePx": 84,
+  "initialZoom": 1.0,
+  "initialFocusX": 640,
+  "initialFocusY": 420,
+  "resultHookSeconds": 1.2,
+  "steps": [
+    { "action": "hold", "seconds": 0.6 },
+    { "action": "scrollTo", "selector": "textarea", "viewportY": 260, "seconds": 0.65 },
+    { "action": "click", "selector": "textarea", "travelFrames": 22, "hesitateFrames": 8 },
+    {
+      "action": "pasteLines",
+      "selector": "textarea",
+      "framesPerLine": 5,
+      "lines": [
+        "Bratman, G. N., et al. (2015). https://doi.org/10.1073/pnas.1510459112",
+        "White, M. P., et al. (2018). https://doi.org/10.1038/s41598-019-44097-3",
+        "Wakefield, A. J., et al. (1998). https://doi.org/10.1016/S0140-6736(97)11096-0",
+        "Chen, L., & Patel, R. (2024). https://doi.org/10.55555/jacs.2024.08841"
+      ]
+    },
+    { "action": "click", "role": "button", "name": "Check.*reference", "travelFrames": 20, "hesitateFrames": 8 },
+    { "action": "hideCursor" },
+    { "action": "waitFor", "text": "Matched publication retracted", "showLoadingFrames": 12 },
+    { "action": "scrollTo", "text": "submitted", "viewportY": 360, "seconds": 0.75, "camera": { "zoom": 1.12 } },
+    { "action": "markPayoff" },
+    { "action": "hold", "seconds": 1.5 },
+    { "action": "scrollTo", "text": "Matched publication retracted", "viewportY": 380, "seconds": 0.75, "camera": { "zoom": 1.14 } },
+    { "action": "hold", "seconds": 1.6 },
+    { "action": "zoom", "zoom": 1.0, "frames": 24 },
+    { "action": "hold", "seconds": 0.7 }
+  ]
+}

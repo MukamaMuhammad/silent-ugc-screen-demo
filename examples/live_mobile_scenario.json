@@ -1,0 +1,23 @@
+{
+  "mode": "mobile",
+  "url": "https://www.veridency.com/apa-citation-generator",
+  "urlBar": "veridency.com/apa-citation-generator",
+  "cursorSizePx": 84,
+  "resultHookSeconds": 1.2,
+  "steps": [
+    { "action": "hold", "seconds": 0.6 },
+    { "action": "scroll", "y": 245, "seconds": 0.6 },
+    { "action": "click", "selector": "input", "travelFrames": 20, "hesitateFrames": 8 },
+    { "action": "type", "selector": "input", "value": "10.1037/ppm0000185", "charsPerFrame": 2, "framesPerChar": 2 },
+    { "action": "click", "role": "button", "name": "Generate citation", "travelFrames": 20, "hesitateFrames": 8 },
+    { "action": "hideCursor" },
+    { "action": "waitFor", "text": "Matched via Crossref", "showLoadingFrames": 12 },
+    { "action": "scrollTo", "text": "Matched via Crossref", "viewportY": 200, "seconds": 0.65, "camera": { "zoom": 1.10, "fy": 420 } },
+    { "action": "markPayoff" },
+    { "action": "hold", "seconds": 1.3 },
+    { "action": "click", "role": "button", "name": "Copy APA 7", "travelFrames": 20, "hesitateFrames": 8 },
+    { "action": "hold", "seconds": 1.0 },
+    { "action": "zoom", "zoom": 1.0, "fy": 384, "frames": 24 },
+    { "action": "hold", "seconds": 0.6 }
+  ]
+}

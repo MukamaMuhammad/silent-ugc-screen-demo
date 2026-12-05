@@ -1,0 +1,30 @@
+{
+  "input": "./raw_pc_recording.mp4",
+  "sourceType": "desktop",
+  "presentation": "crop-fill",
+  "baseCropX": 0.5,
+  "cursorSizePx": 84,
+  "resultHook": {
+    "startSec": 11.0,
+    "durationSec": 1.2
+  },
+  "segments": [
+    { "start": 0.4, "end": 4.2, "speed": 1.0 },
+    { "start": 6.8, "end": 13.5, "speed": 1.0 }
+  ],
+  "focusPushes": [
+    {
+      "atSec": 3.5,
+      "pushSec": 1.0,
+      "holdSec": 2.2,
+      "releaseSec": 0.8,
+      "zoom": 1.35,
+      "fx": 0.5,
+      "fy": 0.52
+    }
+  ],
+  "cursorEvents": [
+    { "atSec": 2.1, "x": 520, "y": 760, "travelFrames": 22, "hesitateFrames": 8, "click": true },
+    { "atSec": 4.0, "x": 540, "y": 1120, "travelFrames": 20, "hesitateFrames": 8, "click": true }
+  ]
+}

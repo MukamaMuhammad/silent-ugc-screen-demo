@@ -1,0 +1,9 @@
+{
+  "name": "silent-ugc-screen-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Agent skill for creating silent, organic 9:16 vertical UGC screen-demo videos from live or existing desktop/mobile recordings with an oversized Screen Studio cursor and smooth focus zooms.",
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

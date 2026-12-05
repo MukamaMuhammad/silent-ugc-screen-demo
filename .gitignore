@@ -1,0 +1,8 @@
+node_modules/
+output/
+verify/
+*.mp4
+*.mov
+*.webm
+__enhance_tmp/
+.DS_Store
